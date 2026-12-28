@@ -1,9 +1,23 @@
-# AI Tools and Technical Education — Portfolio Website
+# AI Tools & Technical Education — Portfolio
 
-A static portfolio presentation focused on AI tools and technical education, as identified by the existing public page title. It serves as a presentation website; the README does not add credentials, contact details, or unsupported claims.
+**Focused teaching and AI workflow showcase**
 
-## View the website
+A static web portfolio with selected educational and practical AI work samples, skills, experience descriptions and an interactive CV view.
 
-[View the existing GitHub Pages site](https://boodybo.github.io/Training_portofolio/).
+[**Open the existing interactive website →**](https://boodybo.github.io/Training_portofolio/)
 
-To inspect the static version locally, open `index.html` in a modern browser and retain the adjacent asset paths. Keep existing source attributions and review third-party licensing before redistribution.
+## What to explore
+
+- Focused portfolio for technical training and AI tools.
+- Selected work samples and practical contribution descriptions.
+- Interactive CV with role focus.
+
+## Run locally
+
+Clone or download this repository and open [`index.html`](index.html) in a modern browser. Keep the source and adjacent asset paths intact.
+
+- [`index.html`](index.html)
+
+## Scope and attribution
+
+Presentation of work and experience, not a new software product separate from the broader [engineering portfolio](https://github.com/boOdybo/Portofolio-ATS). No new qualifications, employers or achievement metrics are claimed. Existing media and third-party licensing should be reviewed before further redistribution.
